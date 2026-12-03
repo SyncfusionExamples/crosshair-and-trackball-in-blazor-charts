@@ -6,51 +6,65 @@ This sample demonstrates how to enable and customize crosshair and trackball fun
 
 The project serves as a reference implementation for adding advanced chart navigation and data-inspection features to Syncfusion Blazor Charts.
 
-## Key Features
+## Features
 
-- Demonstrates crosshair functionality in Syncfusion Blazor Charts.
-- Demonstrates trackball behavior for inspecting chart data points.
-- Shows how crosshair tooltips can be displayed during chart interaction.
-- Includes customization of crosshair tooltip content and appearance.
-- Demonstrates interactive chart navigation through pointer movement.
-- Uses Syncfusion Chart crosshair and trackball features to improve data inspection.
-- Provides chart interaction scenarios that help users analyze chart values without permanently displaying labels.
-- Implements crosshair and trackball rendering within a Blazor chart application.
+- **Crosshair support** - Displays intersecting horizontal and vertical lines to precisely identify chart values at a specific point.
+- **Trackball interaction** - Shows grouped data information across one or more series when users hover over the chart.
+- **Accurate data inspection** - Enables users to examine individual data points with greater precision.
+- **Multi-Series analysis** - Compares values from multiple series at the same X-axis position using trackball functionality.
+- **Interactive tooltip display** - Provides contextual information through dynamically updated tooltips.
+- **Enhanced user experience** - Improves chart navigation and data exploration through interactive mouse and touch support.
+- **Real-time data tracking** - Helps users monitor trends and relationships by moving the crosshair or trackball across the chart.
+- **Customizable interaction settings** - Demonstrates configuring crosshair lines, tooltip appearance, and trackball behavior.
+- **Syncfusion Chart integration** - Showcases interactive analysis features available in the Syncfusion Blazor Chart component.
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open `CrosshairandTrackball.sln`.
-3. Restore all NuGet packages.
-4. Set the `CrosshairandTrackball` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`CrosshairandTrackball.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the folder containing `CrosshairandTrackball.csproj`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CrosshairandTrackball.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local application URL displayed after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Support and Feedback
+## References
+
+**Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/cross-hair-and-track-ball
+
+**Online examples:**
+
+* https://blazor.syncfusion.com/demos/chart/crosshair?theme=fluent2
+* https://blazor.syncfusion.com/demos/chart/trackball?theme=fluent2
+
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- For official documentation related to this feature, see https://help.syncfusion.com/chart-sdk/blazor/charts/cross-hair-and-track-ball
 
 ## License
 
